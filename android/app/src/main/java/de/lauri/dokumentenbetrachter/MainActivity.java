@@ -24,6 +24,7 @@ public class MainActivity extends BridgeActivity {
         // Javascript-Interface an den WebView anbinden
         if (getBridge() != null && getBridge().getWebView() != null) {
             getBridge().getWebView().addJavascriptInterface(new DocumentBridge(), "AndroidDocumentOpener");
+            getBridge().getWebView().addJavascriptInterface(new RustAppCore(), "RustCore");
         }
 
         // Eingehenden Intent beim Start verarbeiten
