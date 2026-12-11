@@ -5,7 +5,7 @@
  */
 
 // Konstante für automatisches Versions-Bumping über GitHub Actions
-const APP_VERSION = 'v1.0.8';
+const APP_VERSION = 'v1.0.9';
 
 (function () {
     'use strict';
